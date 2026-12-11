@@ -6,7 +6,9 @@
 
 ## 兼容性
 
-已在 Bilibili HD **3.71.0**（`tv.danmaku.bilibilihd`）、**iOS 14.3 / Taurine / libhooker** 环境使用。安装包采用传统越狱布局（rootful），内含 ARM64 动态库。包元数据最低要求 iOS 14.0；其他 App 版本、iOS 版本及 rootless 环境未经验证。
+适用于 Bilibili HD **3.71.0** 版本。
+
+安装包面向传统越狱环境（rootful），内含 ARM64 动态库，依赖 libhooker，最低要求 iOS 14.0。
 
 | 广告位置 | 0.1.1 的处理范围 |
 | --- | --- |
@@ -54,3 +56,7 @@ dpkg-deb --root-owner-group -Zxz --build "$pkgroot" \
 请在 [Issues](https://github.com/AYZ-Ya/BiliHD-NoAds/issues) 提供 App、iOS、越狱工具和插件版本，并注明问题是开屏、视频页推广卡片还是播放页右侧横幅。插件日志位于 App 数据容器的 `Documents/BiliNoAds.log`，写入失败时回退到 `/tmp/BiliNoAds.log`。分享日志前请移除账号信息、设备标识和会话凭据。
 
 这是独立的第三方项目，与哔哩哔哩无关联。历史版本状态见 [CHANGELOG.md](CHANGELOG.md)。
+
+## 许可证
+
+项目采用 [MIT 许可证](LICENSE)。

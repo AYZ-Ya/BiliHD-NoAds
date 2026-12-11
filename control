@@ -1,0 +1,9 @@
+Package: com.codex.bilinoads
+Name: BiliNoAds
+Version: 0.1.1
+Architecture: iphoneos-arm
+Description: Removes promoted feed cards and business splash ads from Bilibili HD 3.71.0.
+Maintainer: Codex
+Author: Codex
+Section: Tweaks
+Depends: firmware (>= 14.0), org.coolstar.libhooker
